@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mirrormod",
+  "version": "${version}",
+  "name": "Infinite Mirror Room",
+  "description": "Mirror blocks and a wand that builds an infinite mirror room in seconds.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.mirrormod.MirrorMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

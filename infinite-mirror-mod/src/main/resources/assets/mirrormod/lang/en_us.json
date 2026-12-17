@@ -1,0 +1,6 @@
+{
+  "block.mirrormod.mirror_block": "Mirror Block",
+  "item.mirrormod.room_wand": "Mirror Room Wand",
+  "itemGroup.mirrormod": "Infinite Mirror",
+  "message.mirrormod.built": "Mirror room built!"
+}
